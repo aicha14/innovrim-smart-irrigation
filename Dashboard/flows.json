@@ -1,0 +1,73 @@
+[
+    {
+        "id": "90102738d9604ea5",
+        "type": "ui_chart",
+        "z": "4aa9118049a4103e",
+        "name": "Historique humidite",
+        "group": "group_historique",
+        "order": 1,
+        "width": 12,
+        "height": 6,
+        "label": "Historique humidite du sol",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "100",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1e88e5",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000",
+            "#000000"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 790,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "group_historique",
+        "type": "ui_group",
+        "name": "Historique",
+        "tab": "ui_tab_innovrim",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false
+    },
+    {
+        "id": "ui_tab_innovrim",
+        "type": "ui_tab",
+        "name": "Innovrim",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "50a42329a39283a8",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
